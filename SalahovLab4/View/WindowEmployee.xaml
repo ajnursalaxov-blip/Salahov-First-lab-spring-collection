@@ -1,0 +1,34 @@
+<Window x:Class="SalahovLab4.View.WindowEmployee"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Employees" Height="350" Width="600"
+        Style="{DynamicResource WindowStyle}">
+    <StackPanel>
+        <ListView x:Name="lvEmployee" 
+                  ItemsSource="{Binding ListPersonDpo}" 
+                  SelectedItem="{Binding SelectedPersonDpo}"
+                  Style="{DynamicResource ListViewStyle}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Код" Width="50" DisplayMemberBinding="{Binding Id}"/>
+                    <GridViewColumn Header="Фамилия" Width="120" DisplayMemberBinding="{Binding LastName}"/>
+                    <GridViewColumn Header="Имя" Width="120" DisplayMemberBinding="{Binding FirstName}"/>
+                    <GridViewColumn Header="Должность" Width="120" DisplayMemberBinding="{Binding RoleName}"/>
+                    <GridViewColumn Header="Дата рождения" Width="120" DisplayMemberBinding="{Binding Birthday}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center"
+                    Style="{DynamicResource StackPanelStyle}">
+            <Button Content="Добавить" Height="25" Margin="10,10,5,10" 
+                    Command="{Binding AddPerson}"
+                    Style="{DynamicResource ButtonStyle}"/>
+            <Button Content="Редактировать" Height="25" Margin="10,10,5,10" 
+                    Command="{Binding EditPerson}"
+                    Style="{DynamicResource ButtonStyle}"/>
+            <Button Content="Удалить" Height="25" Margin="10,10,5,10" 
+                    Command="{Binding DeletePerson}"
+                    Style="{DynamicResource ButtonStyle}"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

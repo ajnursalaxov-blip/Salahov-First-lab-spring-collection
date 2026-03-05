@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "RoleId": 1,
+    "FirstName": "Олег",
+    "LastName": null,
+    "Birthday": "21.12.1999"
+  },
+  {
+    "Id": 2,
+    "RoleId": 1,
+    "FirstName": "Айнур",
+    "LastName": "Салахов",
+    "Birthday": "30.12.2004"
+  }
+]

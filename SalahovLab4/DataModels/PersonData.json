@@ -1,0 +1,30 @@
+[
+  {
+    "Id": 1,
+    "RoleId": 1,
+    "FirstName": "Олег",
+    "LastName": null,
+    "Birthday": "21.12.1999"
+  },
+  {
+    "Id": 2,
+    "RoleId": 1,
+    "FirstName": "Айнур",
+    "LastName": "Салахов",
+    "Birthday": "30.12.2004"
+  },
+  {
+    "Id": 3,
+    "RoleId": 2,
+    "FirstName": "Али",
+    "LastName": "Рагимханов",
+    "Birthday": "18.06.1980"
+  },
+  {
+    "Id": 4,
+    "RoleId": 3,
+    "FirstName": "Питер",
+    "LastName": "Паркер",
+    "Birthday": "01.01.2000"
+  }
+]
